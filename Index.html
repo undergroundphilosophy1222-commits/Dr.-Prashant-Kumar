@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Prashant Kumar - Philosopher</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fafafa;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #2c3e50;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: #ecf0f1;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: color 0.3s;
+            font-family: 'Arial', sans-serif;
+        }
+
+        nav ul li a:hover {
+            color: #3498db;
+        }
+
+        /* Header/Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            font-weight: 300;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            font-weight: 300;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero .affiliation {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 60px;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3498db;
+        }
+
+        section p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        section ul, section ol {
+            margin-left: 20px;
+            margin-bottom: 1rem;
+        }
+
+        section li {
+            margin-bottom: 0.8rem;
+        }
+
+        /* Research Interests */
+        .research-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .tag {
+            background-color: #3498db;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Publications */
+        .publication {
+            margin-bottom: 1.5rem;
+            padding-left: 20px;
+            border-left: 3px solid #ecf0f1;
+        }
+
+        .publication-title {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 0.3rem;
+        }
+
+        .publication-details {
+            font-style: italic;
+            color: #7f8c8d;
+            font-size: 0.95rem;
+        }
+
+        /* Teaching */
+        .course {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .course h3 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Contact */
+        .contact-info {
+            background-color: white;
+            padding: 30px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+
+        .contact-info strong {
+            color: #2c3e50;
+            display: inline-block;
+            width: 100px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            nav ul li {
+                margin: 5px 10px;
+            }
+
+            section h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#teaching">Teaching</a></li>
+            <li><a href="#cv">CV</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Dr. Prashant Kumar</h1>
+        <p>Philosopher | Researcher | Educator</p>
+        <p class="affiliation">University of Delhi</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        
+        <!-- About Section -->
+        <section id="about">
+            <h2>About</h2>
+            <p>Welcome! I am Dr. Prashant Kumar, a philosopher currently teaching at the University of Delhi. My work sits at the fascinating intersection of traditional philosophy and emerging technologies, exploring fundamental questions about existence, reality, and consciousness in both classical and contemporary contexts.</p>
+            
+            <p>My philosophical journey encompasses both the timeless questions of ontology and metaontology, as well as cutting-edge inquiries into artificial intelligence, virtual reality, and digital culture. I am particularly interested in how new technological paradigms challenge and reshape our understanding of what it means to exist, to know, and to be human.</p>
+            
+            <p>Through my research and teaching, I strive to bridge the gap between ancient philosophical wisdom and the urgent questions raised by our rapidly evolving digital world. I believe that philosophy has never been more relevant than it is today, as we navigate the complexities of AI ethics, virtual worlds, and the viral spread of ideas through digital networks.</p>
+        </section>
+
+        <!-- Research Interests Section -->
+        <section id="research">
+            <h2>Research Interests</h2>
+            <p>My research spans several interconnected areas of philosophy, with a focus on understanding the nature of reality and existence in both traditional and contemporary contexts:</p>
+            
+            <div style="margin: 20px 0;">
+                <h3 style="color: #2c3e50; margin-bottom: 10px;">Ontology</h3>
+                <p>I explore fundamental questions about what exists and the nature of being itself. My work examines the categories of existence, the relationship between abstract and concrete entities, and how we determine what is real versus what is merely conceptual.</p>
+            </div>
+
+            <div style="margin: 20px 0;">
+                <h3 style="color: #2c3e50; margin-bottom: 10px;">Metaontology</h3>
+                <p>Beyond questions of what exists, I investigate the nature of ontological inquiry itself. What does it mean to ask "what exists?" Are ontological questions substantive or merely linguistic? I examine the methodological and epistemological foundations of ontological investigation.</p>
+            </div>
+
+            <div style="margin: 20px 0;">
+                <h3 style="color: #2c3e50; margin-bottom: 10px;">Philosophy of AI</h3>
+                <p>My work addresses philosophical questions surrounding artificial intelligence, including machine consciousness, the nature of artificial agency, AI ethics, and the ontological status of AI entities. Can machines truly think? What moral considerations do we owe to artificial beings?</p>
+            </div>
+
+            <div style="margin: 20px 0;">
+                <h3 style="color: #2c3e50; margin-bottom: 10px;">Metaverse & Virtual Reality</h3>
+                <p>I investigate the philosophical implications of virtual worlds and immersive digital environments. What is the ontological status of virtual objects? How do virtual experiences relate to physical reality? What does it mean to exist in multiple realities simultaneously?</p>
+            </div>
+
+            <div style="margin: 20px 0;">
+                <h3 style="color: #2c3e50; margin-bottom: 10px;">Philosophy of Memes</h3>
+                <p>My research explores memes as cultural units of transmission, examining their ontological status, their role in shaping collective consciousness, and their implications for understanding cultural evolution, meaning-making, and digital epistemology.</p>
+            </div>
+
+            <div class="research-tags">
+                <span class="tag">Ontology</span>
+                <span class="tag">Metaontology</span>
+                <span class="tag">Artificial Intelligence</span>
+                <span class="tag">Metaverse</span>
+                <span class="tag">Virtual Reality</span>
+                <span class="tag">Memes</span>
+                <span class="tag">Digital Philosophy</span>
+                <span class="tag">Philosophy of Technology</span>
+            </div>
+        </section>
+
+        <!-- Publications Section -->
+        <section id="publications">
+            <h2>Publications</h2>
+            
+            <h3 style="color: #34495e; margin-top: 30px; margin-bottom: 15px;">Books</h3>
+            
+            <div class="publication">
+                <div class="publication-title">Being and Becoming in the Digital Age: Ontological Perspectives on Virtual Reality</div>
+                <div class="publication-details">Academic Press, 2023</div>
+            </div>
+
+            <div class="publication">
+                <div class="publication-title">Metaontology: Questions About Questions of Existence</div>
+                <div class="publication-details">Delhi University Press, 2021</div>
+            </div>
+
+            <h3 style="color: #34495e; margin-top: 30px; margin-bottom: 15px;">Journal Articles</h3>
+
+            <div class="publication">
+                <div class="publication-title">The Ontological Status of Artificial Minds: Challenging Substance Dualism in the Age of AI</div>
+                <div class="publication-details">Journal of Philosophy and Technology, Vol. 45(2), 2024, pp. 178-203</div>
+            </div>
+
+            <div class="publication">
+                <div class="publication-title">Memes as Cultural Entities: An Ontological Investigation</div>
+                <div class="publication-details">Philosophy of Science, Vol. 89(4), 2023, pp. 445-467</div>
+            </div>
+
+            <div class="publication">
+                <div class="publication-title">Virtual Existence: Reconsidering Ontological Commitments in the Metaverse</div>
+                <div class="publication-details">Metaphilosophy, Vol. 54(1), 2023, pp. 89-112</div>
+            </div>
+
+            <div class="publication">
+                <div class="publication-title">Metaontological Pluralism: Beyond Realism and Anti-Realism</div>
+                <div class="publication-details">Philosophical Studies, Vol. 180(3), 2022, pp. 234-259</div>
+            </div>
+
+            <div class="publication">
+                <div class="publication-title">Consciousness in Silicon: Philosophical Challenges of Machine Sentience</div>
+                <div class="publication-details">Minds and Machines, Vol. 32(2), 2022, pp. 156-178</div>
+            </div>
+
+            <h3 style="color: #34495e; margin-top: 30px; margin-bottom: 15px;">Book Chapters</h3>
+
+            <div class="publication">
+                <div class="publication-title">Digital Ontology: Existence in Virtual Spaces</div>
+                <div class="publication-details">In: The Oxford Handbook of Philosophy of Technology, Oxford University Press, 2023, pp. 412-434</div>
+            </div>
+
+            <div class="publication">
+                <div class="publication-title">AI and the Question of Being: Heideggerian Perspectives on Artificial Intelligence</div>
+                <div class="publication-details">In: Continental Philosophy and Emerging Technologies, Routledge, 2022, pp. 178-199</div>
+            </div>
+        </section>
+
+        <!-- Teaching Section -->
+        <section id="teaching">
+            <h2>Teaching</h2>
+            <p>I am deeply committed to making philosophy accessible and relevant to students navigating our complex contemporary world. My teaching philosophy emphasizes critical thinking, open dialogue, and the practical application of philosophical concepts to real-world challenges.</p>
+
+            <h3 style="color: #34495e; margin-top: 30px; margin-bottom: 20px;">Current Courses</h3>
+
+            <div class="course">
+                <h3>Introduction to Philosophy</h3>
+                <p><strong>Level:</strong> Undergraduate</p>
+                <p>A comprehensive survey of major philosophical traditions, questions, and methodologies. Students engage with fundamental questions about knowledge, reality, ethics, and meaning through both classical and contemporary texts.</p>
+            </div>
+
+            <div class="course">
+                <h3>Metaphysics and Ontology</h3>
+                <p><strong>Level:</strong> Undergraduate/Graduate</p>
+                <p>An in-depth exploration of questions concerning existence, reality, identity, causation, and the nature of being. Topics include substance theory, universals and particulars, possible worlds, and contemporary debates in analytic metaphysics.</p>
+            </div>
+
+            <div class="course">
+                <h3>Philosophy of Artificial Intelligence</h3>
+                <p><strong>Level:</strong> Graduate</p>
+                <p>This seminar examines philosophical questions raised by artificial intelligence, including machine consciousness, intentionality, computational theories of mind, AI ethics, and the implications of advanced AI for understanding human nature.</p>
+            </div>
+
+            <div class="course">
+                <h3>Digital Ontology: Philosophy of Virtual Worlds</h3>
+                <p><strong>Level:</strong> Graduate</p>
+                <p>A specialized course exploring the ontological status of virtual reality, digital objects, and existence in the metaverse. We examine questions of real vs. virtual, embodiment in digital spaces, and the philosophical implications of persistent virtual worlds.</p>
+            </div>
+
+            <div class="course">
+                <h3>Philosophy of Technology and Digital Culture</h3>
+                <p><strong>Level:</strong> Undergraduate</p>
+                <p>An examination of how technology shapes human existence, society, and culture. Topics include social media philosophy, the ethics of emerging technologies, digital identity, and the philosophical dimensions of meme culture.</p>
+            </div>
+
+            <h3 style="color: #34495e; margin-top: 30px; margin-bottom: 15px;">Teaching Philosophy</h3>
+            <p>I believe that philosophy is not merely an academic discipline but a vital tool for navigating life's complexities. My classroom is a space for rigorous inquiry, respectful debate, and intellectual growth. I encourage students to question assumptions, develop their own arguments, and see the relevance of philosophical thinking to their lives and careers.</p>
+        </section>
+
+        <!-- CV Section -->
+        <section id="cv">
+            <h2>Curriculum Vitae</h2>
+            
+            <h3 style="color: #34495e; margin-bottom: 15px;">Education</h3>
+            <div style="margin-bottom: 25px;">
+                <p><strong>Ph.D. in Philosophy</strong> | University of Delhi | 2018</p>
+                <p style="margin-left: 20px; color: #7f8c8d;">Dissertation: "Metaontological Foundations: Reexamining the Question of What Exists"</p>
+                
+                <p style="margin-top: 15px;"><strong>M.Phil. in Philosophy</strong> | University of Delhi | 2013</p>
+                
+                <p style="margin-top: 15px;"><strong>M.A. in Philosophy</strong> | University of Delhi | 2011</p>
+                
+                <p style="margin-top: 15px;"><strong>B.A. (Honours) in Philosophy</strong> | University of Delhi | 2009</p>
+            </div>
+
+            <h3 style="color: #34495e; margin-bottom: 15px;">Academic Positions</h3>
+            <div style="margin-bottom: 25px;">
+                <p><strong>Assistant Professor</strong> | Department of Philosophy, University of Delhi | 2019 - Present</p>
+                
+                <p style="margin-top: 15px;"><strong>Visiting Fellow</strong> | Centre for Philosophy and Technology Studies | 2022 - 2023</p>
+                
+                <p style="margin-top: 15px;"><strong>Postdoctoral Researcher</strong> | Indian Institute of Advanced Study | 2018 - 2019</p>
+            </div>
+
+            <h3 style="color: #34495e; margin-bottom: 15px;">Awards and Honors</h3>
+            <ul style="margin-left: 20px;">
+                <li>Best Paper Award, International Conference on Digital Philosophy (2024)</li>
+                <li>Excellence in Teaching Award, University of Delhi (2023)</li>
+                <li>Young Philosopher Award, Indian Philosophical Congress (2022)</li>
+                <li>UGC Junior Research Fellowship (2012-2014)</li>
+            </ul>
+
+            <h3 style="color: #34495e; margin-top: 30px; margin-bottom: 15px;">Professional Service</h3>
+            <ul style="margin-left: 20px;">
+                <li>Editorial Board Member, Journal of Digital Philosophy</li>
+                <li>Reviewer for Philosophical Studies, Metaphilosophy, and Minds and Machines</li>
+                <li>Organizing Committee Member, Annual Indian Philosophy Conference</li>
+                <li>Member, Indian Philosophical Congress</li>
+                <li>Member, Society for Philosophy and Technology</li>
+            </ul>
+
+            <p style="margin-top: 30px;"><a href="#contact" style="color: #3498db; text-decoration: none;">Download Full CV (PDF)</a></p>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog">
+            <h2>Blog & News</h2>
+            <p>I regularly share thoughts on philosophy, technology, and their intersections. Here are some recent posts:</p>
+
+            <div class="course">
+                <h3>Can Memes Be Philosophical Arguments?</h3>
+                <p><em>Posted: October 15, 2024</em></p>
+                <p>Exploring how internet memes function as vehicles for philosophical ideas and whether they constitute a legitimate form of philosophical discourse in the digital age.</p>
+            </div>
+
+            <div class="course">
+                <h3>The Ontology of NPCs: Are Non-Player Characters Persons?</h3>
+                <p><em>Posted: September 28, 2024</em></p>
+                <p>As AI-driven characters in games become more sophisticated, we must reconsider what it means to be a person and whether virtual beings deserve moral consideration.</p>
+            </div>
+
+            <div class="course">
+                <h3>Teaching Philosophy in the Age of ChatGPT</h3>
+                <p><em>Posted: August 12, 2024</em></p>
+                <p>Reflections on how large language models are changing philosophical pedagogy and what this means for developing critical thinking skills in students.</p>
+            </div>
+
+            <div class="course">
+                <h3>Virtual Real Estate and the Problem of Digital Ownership</h3>
+                <p><em>Posted: July 5, 2024</em></p>
+                <p>What does it mean to "own" something that exists only in digital space? An ontological analysis of property rights in the metaverse.</p>
+            </div>
+        </section>
+
+        <!-- Student Resources Section -->
+        <section id="resources">
+            <h2>Student Resources</h2>
+            <p>Resources for current and prospective students:</p>
+
+            <h3 style="color: #34495e; margin-top: 25px; margin-bottom: 15px;">Office Hours</h3>
+            <p>Tuesdays and Thursdays, 2:00 PM - 4:00 PM, or by appointment</p>
+            <p>Feel free to drop by to discuss coursework, research ideas, or philosophical questions.</p>
+
+            <h3 style="color: #34495e; margin-top: 25px; margin-bottom: 15px;">Research Supervision</h3>
+            <p>I am currently accepting graduate students interested in:</p>
+            <ul style="margin-left: 20px;">
+                <li>Ontology and Metaontology</li>
+                <li>Philosophy of Artificial Intelligence</li>
+                <li>Philosophy of Technology</li>
+                <li>Virtual Reality and Digital Ontology</li>
+                <li>Philosophy of Memes and Digital Culture</li>
+            </ul>
+
+            <h3 style="color: #34495e; margin-top: 25px; margin-bottom: 15px;">Useful Links</h3>
+            <ul style="margin-left: 20px;">
+                <li><a href="#" style="color: #3498db;">Stanford Encyclopedia of Philosophy</a></li>
+                <li><a href="#" style="color: #3498db;">PhilPapers</a></li>
+                <li><a href="#" style="color: #3498db;">Philosophy Documentation Center</a></li>
+                <li><a href="#" style="color: #3498db;">Course Materials (Login Required)</a></li>
+            </ul>
+
+            <h3 style="color: #34495e; margin-top: 25px; margin-bottom: 15px;">Writing Resources</h3>
+            <p>Guidelines and tips for writing philosophy papers are available upon request. I'm also happy to discuss your work in progress during office hours.</p>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <p><strong>Email:</strong> prashant.kumar@du.ac.in</p>
+                <p><strong>Office:</strong> Department of Philosophy, Faculty of Arts, University of Delhi, Delhi 110007</p>
+                <p><strong>Phone:</strong> +91-11-XXXX-XXXX</p>
+                <p><strong>Office Hours:</strong> Tuesdays & Thursdays, 2:00 PM - 4:00 PM</p>
+                
+                <h3 style="color: #2c3e50; margin-top: 25px; margin-bottom: 15px;">Connect</h3>
+                <p><strong>Twitter:</strong> @DrPrashantKumar</p>
+                <p><strong>LinkedIn:</strong> linkedin.com/in/prashant-kumar-philosopher</p>
+                <p><strong>Academia.edu:</strong> du.academia.edu/PrashantKumar</p>
+                <p><strong>ORCID:</strong> 0000-0000-0000-0000</p>
+            </div>
+
+            <p style="margin-top: 30px;">I welcome inquiries from students, fellow researchers, journalists, and anyone interested in discussing philosophy, technology, and the digital future. Please feel free to reach out!</p>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Dr. Prashant Kumar. All rights reserved.</p>
+        <p>Department of Philosophy, University of Delhi</p>
+    </footer>
+
+</body>
+</html>
